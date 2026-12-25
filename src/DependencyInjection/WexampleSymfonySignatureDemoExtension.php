@@ -20,14 +20,4 @@ class WexampleSymfonySignatureDemoExtension extends AbstractWexampleSymfonyExten
             $container->prependExtensionConfig('wexample_symfony_activity', ['categories' => ['signature' => []]]);
         }
     }
-
-    public function load(
-        array $configs,
-        ContainerBuilder $container
-    ): void {
-        $this->loadConfig(
-            __DIR__,
-            $container
-        );
-    }
 }
