@@ -91,11 +91,11 @@ final class SignatureDemoController extends AbstractPagesController
         file_put_contents($path, $this->renderView('@WexampleSymfonySignatureDemoBundle/pages/signature_demo/contract.txt.twig', ['date' => $date, 'reference' => $reference]));
         $envelopes->addDocument($envelope, $storage->import($path, 'contract-' . strtolower($reference) . '.txt', $this->getFolder($entityManager, $library)));
 
-        // The signed-in account, the admin account, someone outside.
+        // The signed-in account, the demo account anyone can sign in as, someone outside.
         $envelopes->addSigner($envelope, (string) $user->getUserIdentifier(), method_exists($user, 'getDisplayName') ? $user->getDisplayName() : $user->getUserIdentifier());
 
-        if ($user->getUserIdentifier() !== DemoAccount::ADMIN->getEmail()) {
-            $envelopes->addSigner($envelope, DemoAccount::ADMIN->getEmail(), 'Demo admin');
+        if ($user->getUserIdentifier() !== DemoAccount::ACTIVE->getEmail()) {
+            $envelopes->addSigner($envelope, DemoAccount::ACTIVE->getEmail(), 'Demo account');
         }
 
         $envelopes->addSigner($envelope, self::OUTSIDE_EMAIL, 'Outside client');

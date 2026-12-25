@@ -9,7 +9,7 @@ en:
   sign_in_open: Test accounts
   sample:
     title: A sample envelope
-    intro: "A contract, sent from you to yourself, to the admin account and to %outside%, someone outside: sealed at once, each one told."
+    intro: "A contract, sent from you to yourself, to the demo account and to %outside%, someone outside: sealed at once, each one told."
     send: Send a sample envelope
     compose: Compose one
   outside:
@@ -27,7 +27,7 @@ fr:
   sign_in_open: 'Comptes de test'
   sample:
     title: "Une enveloppe d'exemple"
-    intro: "Un contrat, envoyé de vous à vous-même, au compte administrateur et à %outside%, quelqu'un de l'extérieur : scellé instantanément, chacun informé."
+    intro: "Un contrat, envoyé de vous à vous-même, au compte de démonstration et à %outside%, quelqu'un de l'extérieur : scellé instantanément, chacun informé."
     send: "Envoyer une enveloppe d'exemple"
     compose: 'En composer une'
   outside:
