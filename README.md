@@ -1,6 +1,6 @@
 # symfony-signature-demo
 
-Version: 3.0.2
+Version: 3.0.3
 
 Demo of symfony-signature: a sample envelope sent from the demo account to another and to someone outside, signed, verified, its proof downloaded
 
